@@ -1,0 +1,25 @@
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #252b29;
+  background: #f5f3ee;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-ivory: #f5f3ee;
+  --color-paper: #fffefa;
+  --color-forest: #183b32;
+  --color-forest-dark: #14332c;
+  --color-forest-soft: #e7eee9;
+  --color-charcoal: #252b29;
+  --color-muted: #858b86;
+  --color-line: #e8e5dd;
+  --color-amber: #b98236;
+  --color-amber-soft: #f5eddc;
+  --color-coral: #bf695a;
+  --color-coral-soft: #f7e9e5;
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --shadow-card: 0 12px 34px rgb(34 42 37 / 4%);
+}
